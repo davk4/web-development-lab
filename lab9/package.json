@@ -1,0 +1,6 @@
+{
+  "name": "lab9-js-validation",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node tests/run-tests.js" }
+}

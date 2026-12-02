@@ -1,0 +1,63 @@
+@use "../abstracts" as *;
+
+%face {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow: var(--shadow);
+}
+
+// Block: flip (3D card)
+.flip {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  perspective: 1000px;
+
+  &__inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform var(--speed) var(--ease);
+  }
+
+  &:hover &__inner,
+  &--flipped &__inner { transform: rotateY(180deg); }
+
+  &__front {
+    @extend %face;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--speed) var(--ease);
+    }
+
+    figcaption {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: rem(8px) rem(12px);
+      background: linear-gradient(transparent, rgba(0, 0, 0, .7));
+      color: #fff;
+      font-weight: 700;
+    }
+  }
+
+  &__back {
+    @extend %face;
+    transform: rotateY(180deg);
+    @include flex-center($direction: column);
+    text-align: center;
+    padding: rem(20px);
+    background: var(--color-surface);
+    color: var(--color-text);
+
+    h2 { margin: 0 0 rem(8px); font-size: rem(19.2px); color: var(--color-primary); }
+    p { margin: 0; }
+  }
+}

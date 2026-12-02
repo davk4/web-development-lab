@@ -1,0 +1,15 @@
+@use "../abstracts" as *;
+
+// Block: media
+.media {
+  display: block;
+  width: 100%;
+  max-width: rem(720px);
+  height: auto;
+  border: 0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow);
+  background: #000;
+
+  &--map { aspect-ratio: 16 / 9; background: var(--color-surface); }
+}

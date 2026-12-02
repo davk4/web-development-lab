@@ -1,0 +1,37 @@
+// ===== Функцууд =====
+@use "sass:math";
+@use "sass:color";
+
+$base-font-size: 16px !default;
+
+// px → rem.  rem(24px) => 1.5rem
+@function rem($px, $base: $base-font-size) {
+  @if math.unit($px) != "px" {
+    @error "rem() зөвхөн px утга авна, авсан нь: #{$px}";
+  }
+  @return math.div($px, $base) * 1rem;
+}
+
+// WCAG харьцангуй гэрэлтэлт
+@function _channel($c) {
+  $c: math.div($c, 255);
+  @if $c <= 0.03928 {
+    @return math.div($c, 12.92);
+  }
+  @return math.pow(math.div($c + 0.055, 1.055), 2.4);
+}
+
+@function luminance($color) {
+  $r: _channel(color.channel($color, "red", $space: rgb));
+  $g: _channel(color.channel($color, "green", $space: rgb));
+  $b: _channel(color.channel($color, "blue", $space: rgb));
+  @return 0.2126 * $r + 0.7152 * $g + 0.0722 * $b;
+}
+
+// Өгсөн дэвсгэр өнгөн дээр уншигдах (харанхуй эсвэл цагаан) текстийн өнгө
+@function contrast($bg, $dark: #12141c, $light: #ffffff) {
+  @if luminance($bg) > 0.18 {
+    @return $dark;
+  }
+  @return $light;
+}

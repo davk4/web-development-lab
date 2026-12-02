@@ -1,0 +1,22 @@
+@use "../abstracts" as *;
+
+// Block: btn
+.btn {
+  @include flex-center(inline-flex);
+  gap: rem(6px);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: rem(8px) rem(16px);
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  transition: transform .15s var(--ease), box-shadow .15s var(--ease);
+
+  &:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  &:focus-visible { @include focus-ring; }
+
+  // Modifier
+  &--theme { background: transparent; color: #fff; }
+}

@@ -1,0 +1,23 @@
+// ===== @each-ээр утилити класс үүсгэх =====
+@use "../abstracts" as *;
+
+// .u-text-primary, .u-text-muted, .u-text-text
+@each $name, $value in $utility-colors {
+  .u-text-#{$name} { color: $value !important; }
+}
+
+// .u-radius-sm, .u-radius-md
+@each $name, $value in $radii {
+  .u-radius-#{$name} { border-radius: var(--radius-#{$name}) !important; }
+}
+
+// .u-mt-0 … .u-mt-4, .u-mb-0 … .u-mb-4  (8px алхамтай)
+@each $step in 0, 1, 2, 3, 4 {
+  .u-mt-#{$step} { margin-top: rem($step * 8px) !important; }
+  .u-mb-#{$step} { margin-bottom: rem($step * 8px) !important; }
+}
+
+// .u-text-left / center / right
+@each $align in left, center, right {
+  .u-text-#{$align} { text-align: $align !important; }
+}

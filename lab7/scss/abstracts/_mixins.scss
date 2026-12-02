@@ -1,0 +1,27 @@
+// ===== Mixin-ууд =====
+@use "sass:map";
+@use "tokens" as *;
+
+// Breakpoint: @include respond(md) { ... }
+@mixin respond($name) {
+  @if not map.has-key($breakpoints, $name) {
+    @error "Үл мэдэгдэх breakpoint: #{$name}";
+  }
+  @media (min-width: map.get($breakpoints, $name)) {
+    @content;
+  }
+}
+
+// Агуулгыг голлуулах flex
+@mixin flex-center($display: flex, $direction: row) {
+  display: $display;
+  flex-direction: $direction;
+  justify-content: center;
+  align-items: center;
+}
+
+// Давтагдсан focus хүрээ
+@mixin focus-ring($offset: 3px) {
+  outline: 3px solid var(--color-primary);
+  outline-offset: $offset;
+}

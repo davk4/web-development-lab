@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Лаб 11 — DOM ба Event: tab, lightbox, like, аюулгүй хайлт">
+  <title>Лаб 11 — DOM ба Event</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#grid">Цомог руу шилжих</a>
+  <header class="header"><a href="../index.html">← Бүх лаб</a><strong>📷 Монгол Цомог · Лаб 11</strong></header>
+  <main class="main">
+    <h1>Зургийн цомог</h1>
+    <div class="search">
+      <label for="q">Хайх</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Гарчиг эсвэл газар">
+      <p id="echo" class="echo" aria-live="polite"></p>
+    </div>
+
+    <div role="tablist" aria-label="Ангилал" class="tabs">
+      <button role="tab" type="button" data-tab="all" aria-controls="panel">Бүгд</button>
+      <button role="tab" type="button" data-tab="зун" aria-controls="panel">Зун</button>
+      <button role="tab" type="button" data-tab="уул" aria-controls="panel">Уул</button>
+      <button role="tab" type="button" data-tab="liked" aria-controls="panel">Таалагдсан</button>
+    </div>
+    <p id="count" class="count" aria-live="polite"></p>
+    <div id="panel" role="tabpanel" aria-label="Зургууд">
+      <ul id="grid" class="grid"></ul>
+    </div>
+  </main>
+
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lb-caption">
+    <figure>
+      <img src="" alt="">
+      <figcaption id="lb-caption"></figcaption>
+    </figure>
+    <div class="lb-controls">
+      <button type="button" class="lb-prev" aria-label="Өмнөх зураг">←</button>
+      <button type="button" class="lb-close" aria-label="Хаах">✕ Хаах</button>
+      <button type="button" class="lb-next" aria-label="Дараах зураг">→</button>
+    </div>
+  </dialog>
+</body>
+</html>

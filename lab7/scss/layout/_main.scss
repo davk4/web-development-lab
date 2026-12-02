@@ -1,0 +1,22 @@
+@use "../abstracts" as *;
+
+.main {
+  max-width: rem(1200px);
+  margin: 0 auto;
+  padding: rem(24px) rem(16px);
+
+  @include respond(md) { padding: rem(32px) rem(24px); }
+}
+
+.section {
+  margin-bottom: rem(48px);
+
+  &__title { margin: 0 0 rem(8px); }
+  &__lead { margin: 0 0 rem(24px); color: var(--color-muted); }
+}
+
+.footer {
+  text-align: center;
+  padding: rem(24px);
+  color: var(--color-muted);
+}

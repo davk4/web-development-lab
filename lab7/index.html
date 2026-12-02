@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаб 7 — SCSS refactor: Зургийн цомог: animation, transform, multimedia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Хуудас ачаалахаас өмнө хадгалсан theme-ийг тавина (анивчилтгүй)
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#gallery">Агуулга руу шилжих</a>
+
+  <header class="header">
+    <a class="header__logo" href="#">
+      <!-- Inline SVG — хүртээмжтэй -->
+      <svg class="header__icon" viewBox="0 0 24 24" width="28" height="28" role="img" aria-labelledby="logo-title">
+        <title id="logo-title">Камерын лого</title>
+        <path d="M4 7h3l2-3h6l2 3h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      Монгол Цомог
+    </a>
+    <nav class="nav" aria-label="Үндсэн цэс">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#gallery">Цомог</a></li>
+        <li><a class="nav__link" href="#video">Видео</a></li>
+        <li><a class="nav__link" href="#map">Газрын зураг</a></li>
+        <li><a class="nav__link" href="../index.html">Бүх лаб</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn--theme" type="button" id="theme-toggle" aria-pressed="false">
+      <span aria-hidden="true">🌙</span> <span class="btn__label">Харанхуй</span>
+    </button>
+  </header>
+
+  <main class="main">
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <h1 class="section__title" id="gallery-title">Зургийн цомог</h1>
+      <p class="section__lead">Карт дээр хулгана аваачих, эсвэл «Эргүүлэх» товч дарж арын мэдээллийг харна уу.</p>
+
+      <ul class="gallery">
+        <li class="gallery__item" style="--i: 0">
+          <div class="flip">
+            <div class="flip__inner">
+              <figure class="flip__front"><img src="../lab6/img/photo1.jpg" alt="Хөвсгөл нуурын үдшийн бүрий" loading="lazy" width="1200" height="800"><figcaption>Хөвсгөл нуур</figcaption></figure>
+              <div class="flip__back"><h2>Хөвсгөл нуур</h2><p>Монголын хамгийн гүн цэнгэг устай нуур. Хөвсгөл аймаг.</p></div>
+            </div>
+          </div>
+          <button class="btn btn--flip" type="button" aria-pressed="false">Эргүүлэх</button>
+        </li>
+        <li class="gallery__item" style="--i: 1">
+          <div class="flip"><div class="flip__inner">
+            <figure class="flip__front"><img src="../lab6/img/photo2.jpg" alt="Говийн элсэн манхан" loading="lazy" width="1200" height="800"><figcaption>Хонгорын элс</figcaption></figure>
+            <div class="flip__back"><h2>Хонгорын элс</h2><p>«Дуут манхан» гэгддэг 180 км үргэлжлэх элсэн манхан. Өмнөговь.</p></div>
+          </div></div>
+          <button class="btn btn--flip" type="button" aria-pressed="false">Эргүүлэх</button>
+        </li>
+        <li class="gallery__item" style="--i: 2">
+          <div class="flip"><div class="flip__inner">
+            <figure class="flip__front"><img src="../lab6/img/photo3.jpg" alt="Тэрэлжийн ногоон уулс" loading="lazy" width="1200" height="800"><figcaption>Тэрэлж</figcaption></figure>
+            <div class="flip__back"><h2>Тэрэлж</h2><p>Горхи-Тэрэлжийн байгалийн цогцолборт газар. Төв аймаг.</p></div>
+          </div></div>
+          <button class="btn btn--flip" type="button" aria-pressed="false">Эргүүлэх</button>
+        </li>
+        <li class="gallery__item" style="--i: 3">
+          <div class="flip"><div class="flip__inner">
+            <figure class="flip__front"><img src="../lab6/img/photo4.jpg" alt="Алтайн цаст оргилууд" loading="lazy" width="1200" height="800"><figcaption>Алтай Таван Богд</figcaption></figure>
+            <div class="flip__back"><h2>Алтай Таван Богд</h2><p>Монголын хамгийн өндөр оргил Хүйтэн (4374 м). Баян-Өлгий.</p></div>
+          </div></div>
+          <button class="btn btn--flip" type="button" aria-pressed="false">Эргүүлэх</button>
+        </li>
+        <li class="gallery__item" style="--i: 4">
+          <div class="flip"><div class="flip__inner">
+            <figure class="flip__front"><img src="../lab6/img/photo5.jpg" alt="Орхоны хөндий" loading="lazy" width="1200" height="800"><figcaption>Орхоны хүрхрээ</figcaption></figure>
+            <div class="flip__back"><h2>Орхоны хүрхрээ</h2><p>Улаан цутгалан хүрхрээ, 20 м өндөр. Өвөрхангай.</p></div>
+          </div></div>
+          <button class="btn btn--flip" type="button" aria-pressed="false">Эргүүлэх</button>
+        </li>
+        <li class="gallery__item" style="--i: 5">
+          <div class="flip"><div class="flip__inner">
+            <figure class="flip__front"><img src="../lab6/img/photo6.jpg" alt="Хархорины орой" loading="lazy" width="1200" height="800"><figcaption>Хархорин</figcaption></figure>
+            <div class="flip__back"><h2>Хархорин</h2><p>Их Монгол Улсын эртний нийслэл, Эрдэнэ Зуу хийд. Өвөрхангай.</p></div>
+          </div></div>
+          <button class="btn btn--flip" type="button" aria-pressed="false">Эргүүлэх</button>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="video" aria-labelledby="video-title">
+      <h2 class="section__title" id="video-title">Видео танилцуулга</h2>
+      <video class="media" controls preload="metadata" width="640" height="426" poster="../lab6/img/photo1.jpg">
+        <source src="../lab6/video/clip.webm" type="video/webm">
+        <source src="../lab6/video/clip.mp4" type="video/mp4">
+        <track kind="captions" src="../lab6/video/clip.mn.vtt" srclang="mn" label="Монгол" default>
+        Таны хөтөч видео дэмжихгүй байна. <a href="../lab6/video/clip.mp4">Видеог татах</a>.
+      </video>
+    </section>
+
+    <section class="section" id="map" aria-labelledby="map-title">
+      <h2 class="section__title" id="map-title">Газрын зураг</h2>
+      <!-- iframe: title, sandbox, lazy, referrerpolicy — аюулгүй суулгалт -->
+      <iframe class="media media--map"
+              title="Монгол Улсын газрын зураг (OpenStreetMap)"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=87.7%2C41.5%2C119.9%2C52.2&amp;layer=mapnik"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              sandbox="allow-scripts allow-same-origin"
+              width="640" height="360"></iframe>
+    </section>
+  </main>
+
+  <footer class="footer"><p>&copy; 2026 Монгол Цомог · Вэб зохиомж · Лаб 7</p></footer>
+</body>
+</html>

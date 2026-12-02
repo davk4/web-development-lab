@@ -1,0 +1,12 @@
+// ===== Лаб 7 — Entry point =====
+// abstracts: токен, функц, mixin (CSS гаргахгүй)
+// base → layout → components → utilities дарааллаар
+@use "base/root";
+@use "base/base";
+@use "layout/header";
+@use "layout/main";
+@use "components/button";
+@use "components/gallery";
+@use "components/flip";
+@use "components/media";
+@use "utilities/utilities";

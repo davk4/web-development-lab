@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вэб зохиомж — Лабораторийн ажлууд</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, "Segoe UI", sans-serif; background: #f4f5fb; color: #1d2130; }
+    header { background: linear-gradient(120deg, #4f46e5, #7c3aed); color: #fff; padding: 40px 24px; text-align: center; }
+    h1 { margin: 0 0 8px; }
+    header p { margin: 0; opacity: .9; }
+    main { max-width: 1000px; margin: 0 auto; padding: 32px 16px; }
+    ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+    a.card { display: block; height: 100%; padding: 20px; background: #fff; border-radius: 12px; color: inherit; text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,.06); transition: transform .15s; }
+    a.card:hover, a.card:focus-visible { transform: translateY(-3px); outline: 3px solid #4f46e5; }
+    .num { font-size: .8rem; font-weight: 700; color: #4f46e5; text-transform: uppercase; }
+    h2 { margin: 4px 0 6px; font-size: 1.1rem; }
+    p.d { margin: 0; color: #3f4457; font-size: .92rem; }
+    .note { margin-top: 32px; color: #3f4457; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Вэб зохиомж — Лабораторийн ажлууд</h1>
+    <p>Лаб 1–12, 14</p>
+  </header>
+  <main>
+    <ul>
+      <li><a class="card" href="lab1/index.html"><span class="num">Лаб 1</span><h2>Эхний HTML — товч CV</h2><p class="d">h1, p, ul, a шошго, GitHub Pages</p></a></li>
+      <li><a class="card" href="lab2/index.html"><span class="num">Лаб 2</span><h2>Семантик бүртгэлийн форм</h2><p class="d">header/main/footer, 6+ input төрөл, label for/id, required, pattern</p></a></li>
+      <li><a class="card" href="lab3/index.html"><span class="num">Лаб 3</span><h2>Формыг CSS-ээр загварчлах</h2><p class="d">External CSS, class, box model, badge/tooltip, Google Fonts</p></a></li>
+      <li><a class="card" href="lab4/index.html"><span class="num">Лаб 4</span><h2>Flexbox + Grid layout</h2><p class="d">Nav — Flexbox, 3 баганат карт — Grid, sidebar, footer</p></a></li>
+      <li><a class="card" href="lab5/index.html"><span class="num">Лаб 5</span><h2>Responsive + Wireframe</h2><p class="d">Mobile-First, media query, hamburger цэс</p></a></li>
+      <li><a class="card" href="lab6/index.html"><span class="num">Лаб 6</span><h2>Animation, transform, multimedia</h2><p class="d">3D flip card, stagger, dark mode, video/track/iframe/SVG</p></a></li>
+      <li><a class="card" href="lab7/index.html"><span class="num">Лаб 7</span><h2>Sass/SCSS refactor</h2><p class="d">Token map, mixin, функц, partial, BEM, @each</p></a></li>
+      <li><a class="card" href="lab8/bootstrap/index.html"><span class="num">Лаб 8a</span><h2>Bootstrap хувилбар</h2><p class="d">Navbar, card grid, form validation, data-bs-theme</p></a></li>
+      <li><a class="card" href="lab8/tailwind/index.html"><span class="num">Лаб 8b</span><h2>Tailwind хувилбар</h2><p class="d">@tailwindcss/cli, @theme, @custom-variant dark</p></a></li>
+      <li><a class="card" href="lab9/index.html"><span class="num">Лаб 9</span><h2>JavaScript validation</h2><p class="d">Алгоритм, validator, form холболт</p></a></li>
+      <li><a class="card" href="lab10/index.html"><span class="num">Лаб 10</span><h2>Функц, массив, объект, class</h2><p class="d">class Album, #private, FeaturedAlbum</p></a></li>
+      <li><a class="card" href="lab11/index.html"><span class="num">Лаб 11</span><h2>DOM ба Event</h2><p class="d">Tab, lightbox, like, аюулгүй хайлт</p></a></li>
+      <li><a class="card" href="lab12/index.html"><span class="num">Лаб 12</span><h2>Асинхрон JavaScript</h2><p class="d">Сугалаа шалгагч: retry, timeout, mapLimit, цуцлах</p></a></li>
+      <li><a class="card" href="https://github.com/davk4/web-development-lab/tree/main/lab14"><span class="num">Лаб 14</span><h2>PHP backend</h2><p class="d">JSON API, PRG, CORS, flock (PHP сервер шаарддаг тул GitHub дээр)</p></a></li>
+    </ul>
+    <p class="note">Лаб 14 нь PHP сервер дээр ажилладаг тул GitHub Pages дээр нээгдэхгүй: <code>php -S localhost:8000 -t lab14/public lab14/public/router.php</code></p>
+  </main>
+</body>
+</html>

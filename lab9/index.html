@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаб 9 — Санал хүсэлтийн form, JavaScript validation</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="header">
+    <a class="header__logo" href="../lab6/index.html">📷 Монгол Цомог</a>
+    <a class="header__link" href="../index.html">Бүх лаб</a>
+  </header>
+  <main class="main">
+    <h1>Санал хүсэлт</h1>
+    <p class="lead">Цомгийн талаар санал бичээрэй. (F12 → Console дээр Даалгавар 1, 2-ын үр дүн гарна.)</p>
+    <form id="feedback" class="form" novalidate>
+      <div class="field">
+        <label for="fb-name">Нэр</label>
+        <input id="fb-name" name="name" type="text" autocomplete="name" aria-describedby="fb-name-error">
+        <p class="error" id="fb-name-error" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="fb-email">И-мэйл</label>
+        <input id="fb-email" name="email" type="email" autocomplete="email" aria-describedby="fb-email-error">
+        <p class="error" id="fb-email-error" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="fb-password">Нууц үг</label>
+        <input id="fb-password" name="password" type="password" autocomplete="new-password" aria-describedby="fb-password-error">
+        <p class="error" id="fb-password-error" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="fb-message">Мессеж</label>
+        <textarea id="fb-message" name="message" rows="5" aria-describedby="fb-message-error"></textarea>
+        <p class="error" id="fb-message-error" aria-live="polite"></p>
+      </div>
+      <button class="btn" type="submit">Илгээх</button>
+      <p id="status" class="status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаб 4 — Зургийн цомог портал (Flexbox + Grid)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="logo" href="#">📷 Монгол Цомог</a>
+      <!-- Navigation: Flexbox -->
+      <nav class="nav" aria-label="Үндсэн цэс">
+        <ul class="nav__list">
+          <li><a class="nav__link nav__link--active" href="#">Нүүр</a></li>
+          <li><a class="nav__link" href="#gallery">Цомог</a></li>
+          <li><a class="nav__link" href="#about">Тухай</a></li>
+          <li><a class="nav__link" href="../index.html">Бүх лаб</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main content: CSS Grid (3+ багана) -->
+    <main class="main" id="gallery">
+      <h1 class="main__title">Монголын байгаль</h1>
+      <div class="grid">
+        <article class="card">
+          <img class="card__img" src="../assets/img/photo1.jpg" alt="Хөвсгөл нуурын үдшийн бүрий">
+          <div class="card__body"><h2 class="card__title">Хөвсгөл нуур</h2><p class="card__text">Хөвсгөл аймаг · 2025</p></div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/photo2.jpg" alt="Говийн элсэн манхан">
+          <div class="card__body"><h2 class="card__title">Хонгорын элс</h2><p class="card__text">Өмнөговь · 2024</p></div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/photo3.jpg" alt="Тэрэлжийн ногоон уулс">
+          <div class="card__body"><h2 class="card__title">Тэрэлж</h2><p class="card__text">Төв аймаг · 2025</p></div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/photo4.jpg" alt="Алтайн цаст оргилууд">
+          <div class="card__body"><h2 class="card__title">Алтай Таван Богд</h2><p class="card__text">Баян-Өлгий · 2023</p></div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/photo5.jpg" alt="Орхоны хөндийн ногоон тал">
+          <div class="card__body"><h2 class="card__title">Орхоны хүрхрээ</h2><p class="card__text">Өвөрхангай · 2024</p></div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/photo6.jpg" alt="Хархорины орой">
+          <div class="card__body"><h2 class="card__title">Хархорин</h2><p class="card__text">Өвөрхангай · 2025</p></div>
+        </article>
+      </div>
+    </main>
+
+    <aside class="sidebar" id="about">
+      <section class="widget">
+        <h2 class="widget__title">Ангилал</h2>
+        <ul class="tags">
+          <li><a class="tag" href="#">Нуур</a></li>
+          <li><a class="tag" href="#">Говь</a></li>
+          <li><a class="tag" href="#">Уул</a></li>
+          <li><a class="tag" href="#">Түүх</a></li>
+        </ul>
+      </section>
+      <section class="widget">
+        <h2 class="widget__title">Тухай</h2>
+        <p>Монголын үзэсгэлэнт газруудын зургийг цуглуулсан цомог.</p>
+      </section>
+    </aside>
+
+    <footer class="footer">
+      <p>&copy; 2026 Монгол Цомог</p>
+      <p>Вэб зохиомж · Лаб 4</p>
+    </footer>
+  </div>
+</body>
+</html>

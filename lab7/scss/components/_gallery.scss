@@ -1,0 +1,26 @@
+@use "../abstracts" as *;
+
+// Block: gallery
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(rem(260px), 1fr));
+  gap: rem(24px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: rem(10px);
+    align-items: flex-start;
+    opacity: 0;
+    animation: fade-up .6s var(--ease) forwards;
+    animation-delay: calc(var(--i) * 120ms);
+  }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px) scale(.96); }
+  to   { opacity: 1; transform: none; }
+}

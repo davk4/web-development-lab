@@ -1,0 +1,38 @@
+@use "../abstracts" as *;
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  transition: background-color var(--speed), color var(--speed);
+}
+
+img { max-width: 100%; display: block; }
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: rem(8px);
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  padding: rem(8px) rem(12px);
+  border-radius: var(--radius-sm);
+
+  &:focus { left: rem(8px); z-index: 100; }
+}
+
+// Хөдөлгөөн багасгах
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .gallery__item { opacity: 1; }
+}

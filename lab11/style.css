@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Segoe UI", sans-serif; background: #f4f5fb; color: #1d2130; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; background: #fff; padding: 8px; z-index: 9; }
+.header { display: flex; justify-content: space-between; padding: 12px 24px; background: #1d2130; color: #fff; }
+.header a { color: #e0e3f0; }
+.main { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+.search { display: grid; gap: 4px; max-width: 420px; }
+.search label { font-weight: 600; }
+input, button { font: inherit; }
+input { padding: 8px 10px; border: 1px solid #b8bdd1; border-radius: 8px; }
+.echo { min-height: 1.4em; margin: 0; color: #3f4457; }
+:focus-visible { outline: 3px solid #4f46e5; outline-offset: 2px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 16px 0 4px; border-bottom: 2px solid #d6d9e6; }
+[role="tab"] { padding: 8px 16px; border: 0; background: none; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; color: #3f4457; }
+[role="tab"][aria-selected="true"] { border-color: #4f46e5; color: #3730a3; font-weight: 700; }
+.count { color: #3f4457; }
+.grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px; }
+.card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.06); }
+.open { display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in; background: none; }
+.open img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+.card__body { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; gap: 8px; }
+.card h2 { margin: 0; font-size: 1rem; }
+.like { padding: 6px 10px; border: 1px solid #fda4af; border-radius: 999px; background: #fff; color: #9f1239; cursor: pointer; white-space: nowrap; }
+.like[aria-pressed="true"] { background: #ffe4e6; }
+.lightbox { padding: 0; border: 0; border-radius: 12px; max-width: min(90vw, 960px); background: #111; color: #fff; }
+.lightbox::backdrop { background: rgba(0,0,0,.75); }
+.lightbox figure { margin: 0; }
+.lightbox img { display: block; width: 100%; max-height: 70vh; object-fit: contain; }
+.lightbox figcaption { padding: 10px 16px; }
+.lb-controls { display: flex; justify-content: space-between; padding: 0 16px 16px; }
+.lb-controls button { padding: 8px 16px; border-radius: 8px; border: 1px solid #555; background: #222; color: #fff; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

@@ -1,0 +1,27 @@
+// ===== :root custom property-ууд map-аас үүснэ =====
+@use "sass:map";
+@use "../abstracts" as *;
+
+@mixin emit-colors($map) {
+  @each $name, $value in $map {
+    --color-#{$name}: #{$value};
+  }
+  --color-primary-contrast: #{contrast(map.get($map, "primary"))};
+}
+
+:root {
+  @include emit-colors($colors-light);
+  @each $name, $value in $radii {
+    --radius-#{$name}: #{rem($value)};
+  }
+  --shadow: 0 6px 20px rgba(0, 0, 0, .08);
+  --speed: #{$speed};
+  --ease: #{$ease};
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  @include emit-colors($colors-dark);
+  --shadow: 0 6px 20px rgba(0, 0, 0, .4);
+  color-scheme: dark;
+}

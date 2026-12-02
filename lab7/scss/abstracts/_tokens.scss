@@ -1,0 +1,41 @@
+// ===== Design tokens: map хэлбэрээр =====
+@use "sass:map";
+
+$colors-light: (
+  "bg": #f4f5fb,
+  "surface": #ffffff,
+  "text": #1d2130,
+  "muted": #5d6278,
+  "primary": #4f46e5,
+  "header": #1d2130,
+);
+
+$colors-dark: (
+  "bg": #12141c,
+  "surface": #1d2130,
+  "text": #e8eaf3,
+  "muted": #a4a9c0,
+  "primary": #8b85ff,
+  "header": #0b0c12,
+);
+
+$radii: (
+  "sm": 8px,
+  "md": 14px,
+);
+
+$breakpoints: (
+  "md": 768px,
+);
+
+// Утилити классуудад ашиглах өнгө
+$utility-colors: (
+  "primary": var(--color-primary),
+  "muted": var(--color-muted),
+  "text": var(--color-text),
+);
+
+$header-link: #cfd3e6;
+$header-hover: #3b4262;
+$speed: .5s;
+$ease: cubic-bezier(.2, .7, .2, 1);

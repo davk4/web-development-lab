@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаб 2 — Бүртгэлийн анкет</title>
+</head>
+<body>
+  <header>
+    <h1>Оюутны клубын бүртгэл</h1>
+    <nav>
+      <a href="../index.html">Бүх лаб</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Бүртгэлийн анкет</h2>
+      <p>Одоор (<abbr title="заавал бөглөх">*</abbr>) тэмдэглэсэн талбарыг заавал бөглөнө.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Хувийн мэдээлэл</legend>
+
+          <p>
+            <label for="fullname">Овог нэр *</label><br>
+            <input type="text" id="fullname" name="fullname" required minlength="2" maxlength="50"
+                   pattern="[A-Za-zА-Яа-яЁёӨөҮү\s\-]{2,50}" title="2–50 үсэг, тоо оруулахгүй"
+                   autocomplete="name">
+          </p>
+
+          <p>
+            <label for="email">И-мэйл *</label><br>
+            <input type="email" id="email" name="email" required autocomplete="email"
+                   placeholder="name@example.com">
+          </p>
+
+          <p>
+            <label for="password">Нууц үг *</label><br>
+            <input type="password" id="password" name="password" required minlength="8"
+                   pattern="(?=.*\d)(?=.*[A-Za-zА-Яа-яЁёӨөҮү]).{8,}"
+                   title="Дор хаяж 8 тэмдэгт, үсэг ба тоо агуулна" autocomplete="new-password">
+          </p>
+
+          <p>
+            <label for="phone">Утас</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{8}" title="8 оронтой тоо"
+                   placeholder="99112233">
+          </p>
+
+          <p>
+            <label for="birthdate">Төрсөн огноо *</label><br>
+            <input type="date" id="birthdate" name="birthdate" required min="1950-01-01" max="2012-12-31">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Хүйс *</legend>
+          <input type="radio" id="gender-m" name="gender" value="male" required>
+          <label for="gender-m">Эрэгтэй</label>
+          <input type="radio" id="gender-f" name="gender" value="female">
+          <label for="gender-f">Эмэгтэй</label>
+          <input type="radio" id="gender-o" name="gender" value="other">
+          <label for="gender-o">Бусад</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Сонирхол</legend>
+          <input type="checkbox" id="int-web" name="interests" value="web">
+          <label for="int-web">Вэб хөгжүүлэлт</label>
+          <input type="checkbox" id="int-design" name="interests" value="design">
+          <label for="int-design">Дизайн</label>
+          <input type="checkbox" id="int-ai" name="interests" value="ai">
+          <label for="int-ai">Хиймэл оюун</label>
+          <input type="checkbox" id="int-game" name="interests" value="game">
+          <label for="int-game">Тоглоом хөгжүүлэлт</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Нэмэлт</legend>
+          <p>
+            <label for="course">Курс *</label><br>
+            <select id="course" name="course" required>
+              <option value="">— Сонгоно уу —</option>
+              <option value="1">1-р курс</option>
+              <option value="2">2-р курс</option>
+              <option value="3">3-р курс</option>
+              <option value="4">4-р курс</option>
+            </select>
+          </p>
+          <p>
+            <label for="about">Өөрийн тухай</label><br>
+            <textarea id="about" name="about" rows="4" maxlength="300"></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">Үйлчилгээний нөхцөлийг зөвшөөрч байна *</label>
+          </p>
+        </fieldset>
+
+        <button type="submit">Бүртгүүлэх</button>
+        <button type="reset">Цэвэрлэх</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Вэб зохиомж — Лаборатори 02</p>
+  </footer>
+</body>
+</html>

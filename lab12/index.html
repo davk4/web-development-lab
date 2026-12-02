@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаб 12 — Сугалааны дугаар асинхрон шалгах</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="header"><a href="../index.html">← Бүх лаб</a><strong>🎟️ Сугалаа шалгагч · Лаб 12</strong></header>
+  <main class="main">
+    <h1>Сугалааны дугаар шалгах</h1>
+    <p class="lead">6 оронтой дугааруудыг зай, таслал эсвэл шинэ мөрөөр тусгаарлан оруулна. Жишиг сервер 0.3–0.9 сек хариулж, 10% магадлалтай алдаа өгнө. (Хожих дугаар: 123456, 777777, 202612)</p>
+    <form id="form" class="form">
+      <label for="numbers">Дугаарууд</label>
+      <textarea id="numbers" rows="4">123456, 111111, 777777, 12ab56, 202612, 999999</textarea>
+      <div class="row">
+        <label for="limit">Нэгэн зэрэг</label>
+        <select id="limit">
+          <option value="1">1 (дараалан)</option>
+          <option value="3" selected>3</option>
+          <option value="10">10 (бүгд)</option>
+        </select>
+        <button id="submit" type="submit">Шалгах</button>
+        <button id="cancel" type="button" disabled>Цуцлах</button>
+        <span id="progress" class="progress" aria-live="polite"></span>
+      </div>
+    </form>
+    <p id="status" class="status" role="status"></p>
+    <ol id="results" class="results" aria-live="polite" aria-busy="false"></ol>
+  </main>
+</body>
+</html>

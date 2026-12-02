@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаб 3 — CSS-ээр загварчилсан анкет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">Оюутны клубын бүртгэл <span class="badge">Шинэ</span></h1>
+    <nav><a class="nav-link" href="../index.html">← Бүх лаб</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 class="card-title">Бүртгэлийн анкет</h2>
+      <p class="hint">Одоор (*) тэмдэглэсэн талбарыг заавал бөглөнө.</p>
+
+      <form class="form" action="#" method="post">
+        <fieldset class="group">
+          <legend class="group-title">Хувийн мэдээлэл</legend>
+
+          <div class="field">
+            <label class="label" for="fullname">Овог нэр *</label>
+            <input class="input" type="text" id="fullname" name="fullname" required minlength="2" maxlength="50"
+                   pattern="[A-Za-zА-Яа-яЁёӨөҮү\s\-]{2,50}" title="2–50 үсэг, тоо оруулахгүй" autocomplete="name">
+          </div>
+
+          <div class="field">
+            <label class="label" for="email">И-мэйл *</label>
+            <input class="input" type="email" id="email" name="email" required autocomplete="email" placeholder="name@example.com">
+          </div>
+
+          <div class="field">
+            <label class="label" for="password">
+              Нууц үг *
+              <span class="tooltip" tabindex="0" aria-describedby="pw-tip">?
+                <span class="tooltip-text" id="pw-tip" role="tooltip">Дор хаяж 8 тэмдэгт, үсэг ба тоо агуулна</span>
+              </span>
+            </label>
+            <input class="input" type="password" id="password" name="password" required minlength="8"
+                   pattern="(?=.*\d)(?=.*[A-Za-zА-Яа-яЁёӨөҮү]).{8,}" title="Дор хаяж 8 тэмдэгт, үсэг ба тоо" autocomplete="new-password">
+          </div>
+
+          <div class="field">
+            <label class="label" for="phone">Утас</label>
+            <input class="input" type="tel" id="phone" name="phone" pattern="[0-9]{8}" title="8 оронтой тоо" placeholder="99112233">
+          </div>
+
+          <div class="field">
+            <label class="label" for="birthdate">Төрсөн огноо *</label>
+            <input class="input" type="date" id="birthdate" name="birthdate" required min="1950-01-01" max="2012-12-31">
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend class="group-title">Хүйс *</legend>
+          <div class="choices">
+            <span class="choice"><input type="radio" id="gender-m" name="gender" value="male" required><label for="gender-m">Эрэгтэй</label></span>
+            <span class="choice"><input type="radio" id="gender-f" name="gender" value="female"><label for="gender-f">Эмэгтэй</label></span>
+            <span class="choice"><input type="radio" id="gender-o" name="gender" value="other"><label for="gender-o">Бусад</label></span>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend class="group-title">Сонирхол</legend>
+          <div class="choices">
+            <span class="choice"><input type="checkbox" id="int-web" name="interests" value="web"><label for="int-web">Вэб хөгжүүлэлт</label></span>
+            <span class="choice"><input type="checkbox" id="int-design" name="interests" value="design"><label for="int-design">Дизайн</label></span>
+            <span class="choice"><input type="checkbox" id="int-ai" name="interests" value="ai"><label for="int-ai">Хиймэл оюун</label></span>
+            <span class="choice"><input type="checkbox" id="int-game" name="interests" value="game"><label for="int-game">Тоглоом</label></span>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend class="group-title">Нэмэлт</legend>
+          <div class="field">
+            <label class="label" for="course">Курс *</label>
+            <select class="input" id="course" name="course" required>
+              <option value="">— Сонгоно уу —</option>
+              <option value="1">1-р курс</option>
+              <option value="2">2-р курс</option>
+              <option value="3">3-р курс</option>
+              <option value="4">4-р курс</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="label" for="about">Өөрийн тухай</label>
+            <textarea class="input" id="about" name="about" rows="4" maxlength="300"></textarea>
+          </div>
+          <div class="choice">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">Үйлчилгээний нөхцөлийг зөвшөөрч байна *</label>
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">Бүртгүүлэх</button>
+          <button class="btn btn-ghost" type="reset">Цэвэрлэх</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Вэб зохиомж — Лаборатори 03</p>
+  </footer>
+</body>
+</html>

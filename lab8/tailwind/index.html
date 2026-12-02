@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Монгол Цомог — Tailwind CSS хувилбар (Лаб 8)">
+  <title>Лаб 8 — Tailwind хувилбар</title>
+  <script>try { const t = localStorage.getItem('tw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+  <nav class="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
+      <a class="text-lg font-bold" href="#">📷 Монгол Цомог</a>
+      <button id="menuBtn" class="rounded-md border border-slate-300 px-3 py-1 lg:hidden dark:border-slate-700" type="button" aria-controls="mainNav" aria-expanded="false">☰ <span class="sr-only">Цэс нээх</span></button>
+      <div id="mainNav" class="hidden w-full lg:flex lg:w-auto lg:items-center lg:gap-6">
+        <ul class="flex flex-col gap-1 lg:flex-row lg:gap-2">
+          <li><a class="block rounded-md px-3 py-2 font-medium text-brand dark:text-brand-light" aria-current="page" href="#gallery">Цомог</a></li>
+          <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800" href="#feedback">Санал хүсэлт</a></li>
+          <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100 dark:hover:bg-slate-800" href="../../index.html">Бүх лаб</a></li>
+        </ul>
+        <button id="themeBtn" class="mt-2 rounded-md border border-slate-300 px-3 py-1.5 lg:mt-0 dark:border-slate-700" type="button" aria-pressed="false">🌙 Харанхуй</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="mx-auto max-w-6xl px-4 py-6">
+    <h1 class="mb-6 text-3xl font-semibold" id="gallery">Зургийн цомог</h1>
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <article class="overflow-hidden rounded-xl bg-white shadow-sm dark:bg-slate-900"><img class="aspect-[3/2] w-full object-cover" src="../../lab6/img/photo1.jpg" alt="Хөвсгөл нуур" width="1200" height="800"><div class="p-4"><h2 class="text-lg font-semibold">Хөвсгөл нуур</h2><p class="mb-3 text-slate-600 dark:text-slate-400">Хөвсгөл · 2025</p><a href="#" class="inline-block rounded-md bg-brand px-3 py-1.5 text-sm text-white hover:bg-brand-dark dark:bg-brand-light dark:text-slate-950">Дэлгэрэнгүй</a></div></article>
+      <article class="overflow-hidden rounded-xl bg-white shadow-sm dark:bg-slate-900"><img class="aspect-[3/2] w-full object-cover" src="../../lab6/img/photo2.jpg" alt="Хонгорын элс" width="1200" height="800" loading="lazy"><div class="p-4"><h2 class="text-lg font-semibold">Хонгорын элс</h2><p class="mb-3 text-slate-600 dark:text-slate-400">Өмнөговь · 2024</p><a href="#" class="inline-block rounded-md bg-brand px-3 py-1.5 text-sm text-white hover:bg-brand-dark dark:bg-brand-light dark:text-slate-950">Дэлгэрэнгүй</a></div></article>
+      <article class="overflow-hidden rounded-xl bg-white shadow-sm dark:bg-slate-900"><img class="aspect-[3/2] w-full object-cover" src="../../lab6/img/photo3.jpg" alt="Тэрэлж" width="1200" height="800" loading="lazy"><div class="p-4"><h2 class="text-lg font-semibold">Тэрэлж</h2><p class="mb-3 text-slate-600 dark:text-slate-400">Төв · 2025</p><a href="#" class="inline-block rounded-md bg-brand px-3 py-1.5 text-sm text-white hover:bg-brand-dark dark:bg-brand-light dark:text-slate-950">Дэлгэрэнгүй</a></div></article>
+      <article class="overflow-hidden rounded-xl bg-white shadow-sm dark:bg-slate-900"><img class="aspect-[3/2] w-full object-cover" src="../../lab6/img/photo4.jpg" alt="Алтай Таван Богд" width="1200" height="800" loading="lazy"><div class="p-4"><h2 class="text-lg font-semibold">Алтай Таван Богд</h2><p class="mb-3 text-slate-600 dark:text-slate-400">Баян-Өлгий · 2023</p><a href="#" class="inline-block rounded-md bg-brand px-3 py-1.5 text-sm text-white hover:bg-brand-dark dark:bg-brand-light dark:text-slate-950">Дэлгэрэнгүй</a></div></article>
+      <article class="overflow-hidden rounded-xl bg-white shadow-sm dark:bg-slate-900"><img class="aspect-[3/2] w-full object-cover" src="../../lab6/img/photo5.jpg" alt="Орхоны хүрхрээ" width="1200" height="800" loading="lazy"><div class="p-4"><h2 class="text-lg font-semibold">Орхоны хүрхрээ</h2><p class="mb-3 text-slate-600 dark:text-slate-400">Өвөрхангай · 2024</p><a href="#" class="inline-block rounded-md bg-brand px-3 py-1.5 text-sm text-white hover:bg-brand-dark dark:bg-brand-light dark:text-slate-950">Дэлгэрэнгүй</a></div></article>
+      <article class="overflow-hidden rounded-xl bg-white shadow-sm dark:bg-slate-900"><img class="aspect-[3/2] w-full object-cover" src="../../lab6/img/photo6.jpg" alt="Хархорин" width="1200" height="800" loading="lazy"><div class="p-4"><h2 class="text-lg font-semibold">Хархорин</h2><p class="mb-3 text-slate-600 dark:text-slate-400">Өвөрхангай · 2025</p><a href="#" class="inline-block rounded-md bg-brand px-3 py-1.5 text-sm text-white hover:bg-brand-dark dark:bg-brand-light dark:text-slate-950">Дэлгэрэнгүй</a></div></article>
+    </div>
+
+    <section class="mt-12" id="feedback" aria-labelledby="fb-title">
+      <h2 class="mb-4 text-2xl font-semibold" id="fb-title">Санал хүсэлт</h2>
+      <form id="fbForm" class="grid grid-cols-1 gap-4 md:grid-cols-2" novalidate>
+        <div>
+          <label for="fbName" class="mb-1 block font-medium">Нэр</label>
+          <input id="fbName" type="text" required minlength="2" maxlength="50" class="peer w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-brand focus:ring-2 focus:ring-brand/30 focus:outline-none dark:border-slate-700 dark:bg-slate-900 [.validated_&]:invalid:border-red-500">
+          <p class="mt-1 hidden text-sm text-red-600 [.validated_&]:peer-invalid:block">2–50 тэмдэгт нэр оруулна уу.</p>
+        </div>
+        <div>
+          <label for="fbEmail" class="mb-1 block font-medium">И-мэйл</label>
+          <input id="fbEmail" type="email" required class="peer w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-brand focus:ring-2 focus:ring-brand/30 focus:outline-none dark:border-slate-700 dark:bg-slate-900 [.validated_&]:invalid:border-red-500">
+          <p class="mt-1 hidden text-sm text-red-600 [.validated_&]:peer-invalid:block">Зөв и-мэйл хаяг оруулна уу.</p>
+        </div>
+        <div class="md:col-span-2">
+          <label for="fbMsg" class="mb-1 block font-medium">Мессеж</label>
+          <textarea id="fbMsg" rows="3" required minlength="10" maxlength="500" class="peer w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-brand focus:ring-2 focus:ring-brand/30 focus:outline-none dark:border-slate-700 dark:bg-slate-900 [.validated_&]:invalid:border-red-500"></textarea>
+          <p class="mt-1 hidden text-sm text-red-600 [.validated_&]:peer-invalid:block">10–500 тэмдэгт бичнэ үү.</p>
+        </div>
+        <div class="md:col-span-2">
+          <label class="inline-flex items-center gap-2"><input id="fbAgree" type="checkbox" required class="size-4 accent-brand"> Мэдээллээ хуваалцахыг зөвшөөрч байна</label>
+        </div>
+        <div class="md:col-span-2"><button class="rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand-dark dark:bg-brand-light dark:text-slate-950" type="submit">Илгээх</button></div>
+      </form>
+      <p id="fbOk" class="mt-4 hidden rounded-md bg-green-100 p-3 text-green-800 dark:bg-green-900 dark:text-green-100" role="status">Баярлалаа! Таны санал хүлээн авлаа.</p>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 py-4 text-center text-slate-600 dark:border-slate-800 dark:text-slate-400">&copy; 2026 Монгол Цомог · Tailwind CSS 4 · Лаб 8</footer>
+
+  <script>
+    const html = document.documentElement;
+    const themeBtn = document.getElementById('themeBtn');
+    const setTheme = (t) => {
+      html.dataset.theme = t;
+      themeBtn.setAttribute('aria-pressed', String(t === 'dark'));
+      themeBtn.textContent = t === 'dark' ? '☀️ Гэрэлтэй' : '🌙 Харанхуй';
+      try { localStorage.setItem('tw-theme', t); } catch (e) {}
+    };
+    setTheme(html.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+    themeBtn.addEventListener('click', () => setTheme(html.dataset.theme === 'dark' ? 'light' : 'dark'));
+
+    const menuBtn = document.getElementById('menuBtn');
+    menuBtn.addEventListener('click', () => {
+      const open = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!open));
+      document.getElementById('mainNav').classList.toggle('hidden', open);
+    });
+
+    const form = document.getElementById('fbForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ok = form.checkValidity();
+      form.classList.add('validated');
+      document.getElementById('fbOk').classList.toggle('hidden', !ok);
+      if (ok) { form.reset(); form.classList.remove('validated'); }
+    });
+  </script>
+</body>
+</html>

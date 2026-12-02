@@ -1,0 +1,49 @@
+@use "../abstracts" as *;
+
+// Block: header
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: rem(12px);
+  padding: rem(12px) rem(24px);
+  background: var(--color-header);
+  color: #fff;
+
+  @include respond(md) { padding: rem(16px) rem(32px); }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: rem(8px);
+    color: #fff;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  &__icon { color: var(--color-primary); }
+}
+
+// Block: nav
+.nav {
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: rem(4px);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__link {
+    display: block;
+    padding: rem(8px) rem(12px);
+    border-radius: var(--radius-sm);
+    color: $header-link;
+    text-decoration: none;
+    transition: background-color .2s, color .2s;
+
+    &:hover, &:focus-visible { background: $header-hover; color: #fff; }
+  }
+}
