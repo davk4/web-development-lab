@@ -5,6 +5,6 @@
   { "id": 4, "title": "Алтай Таван Богд", "place": "Баян-Өлгий", "date": "2023-08-15", "likes": 51, "tags": ["уул", "цас"], "src": "img/photo4.jpg" },
   { "id": 5, "title": "Орхоны хүрхрээ", "place": "Өвөрхангай", "date": "2024-07-28", "likes": 27, "tags": ["ус", "зун"], "src": "img/photo5.jpg" },
   { "id": 6, "title": "Хархорин", "place": "Өвөрхангай", "date": "2025-05-02", "likes": 33, "tags": ["түүх"], "src": "img/photo6.jpg" },
-  { "id": 7, "title": "Ёлын ам", "place": "Өмнөговь", "date": "2024-06-11", "likes": 22, "tags": ["говь", "уул"], "src": "img/photo1.jpg" },
-  { "id": 8, "title": "Амарбаясгалант хийд", "place": "Сэлэнгэ", "date": "2023-09-30", "likes": 15, "tags": ["түүх"], "src": "img/photo2.jpg" }
+  { "id": 7, "title": "Ёлын ам", "place": "Өмнөговь", "date": "2024-06-11", "likes": 22, "tags": ["говь", "уул"], "src": "img/photo2.jpg" },
+  { "id": 8, "title": "Амарбаясгалант хийд", "place": "Сэлэнгэ", "date": "2023-09-30", "likes": 15, "tags": ["түүх"], "src": "img/photo6.jpg" }
 ]
